@@ -24,7 +24,7 @@ ul li a {
 }
 
 ul li a:hover {
-    background-color: #cc6600;
+    background-color: #ff9900;
 }
 
 header {
@@ -32,23 +32,21 @@ header {
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    height: 50vh;
+    height: 60vh;
     background-color: #666666;
     border-radius: 5px;
 }
 
 .bigBlock {
-    background-color: #cc6600;
+    background-color: #ff9900;
     border-radius: 5px;
+    padding: 5px;
 }
 
 .smallBlock {
-    background-color: #cc6600;
+    background-color: #ff9900;
     border-radius: 5px;
-}
-
-.content {
-    margin: 5px;
+    padding: 5px;
 }
 
 footer {
@@ -56,7 +54,7 @@ footer {
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    height: 20vh;
+    height: 30vh;
     background-color: #666666;
     border-radius: 5px;
 }
