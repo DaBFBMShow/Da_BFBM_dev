@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+  <channel>
+    <title>Your Site Name</title>
+    <link>https://example.com</link>
+    <description>Updates and new posts.</description>
+    <item>
+      <title>First Post</title>
+      <link>https://example.com</link>
+      <guid>https://example.com</guid>
+      <pubDate>Sun, 20 Dec 2026 14:00:00 -0600</pubDate>
+      <description>Short summary of the post.</description>
+    </item>
+  </channel>
+</rss>

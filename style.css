@@ -1,9 +1,11 @@
 body {
-    background-color: #808080;
+    background-color: black;
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
 }
 
 ul {
-    background-color: #999999;
+    background-color: black;
     list-style-type: none;
     margin: 0;
     padding: 0;
@@ -17,7 +19,7 @@ ul li {
 
 ul li a {
     display: block;
-    color: black;
+    color: white;
     text-align: center;
     padding: 14px 16px;
     text-decoration: none;
@@ -33,20 +35,37 @@ header {
     align-items: center;
     justify-content: center;
     height: 60vh;
-    background-color: #666666;
+    background-color: #ff9900;
+    color:white;
     border-radius: 5px;
 }
 
 .bigBlock {
-    background-color: #ff9900;
+    color: white;
     border-radius: 5px;
     padding: 5px;
 }
 
-.smallBlock {
+.bigBlock:hover {
     background-color: #ff9900;
+    color: black;
+}
+
+.bigBlock2 {
+    margin: 15px;
     border-radius: 5px;
-    padding: 5px;
+    max-width: 500px;
+}
+
+.bigBlock2:hover {
+    background-color:#ff9900;
+    color: black;
+}
+
+.projects {
+    display: flex;
+    flex-direction: row;
+    padding: 50px;
 }
 
 footer {
@@ -55,11 +74,11 @@ footer {
     align-items: center;
     justify-content: center;
     height: 30vh;
-    background-color: #666666;
     border-radius: 5px;
+    color: white;
 }
 
 footer a {
     text-decoration: none;
-    color: black;
+    color: white;
 }
